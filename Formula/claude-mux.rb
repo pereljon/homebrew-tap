@@ -1,8 +1,8 @@
 class ClaudeMux < Formula
   desc "Persistent Claude Code sessions in tmux with Remote Control"
   homepage "https://github.com/pereljon/claude-mux"
-  url "https://github.com/pereljon/claude-mux/archive/refs/tags/v2.4.4.tar.gz"
-  sha256 "c52f244c0f1845ce76d7c7d2348b04bca7003370870ef890f41a45b7841e5f60"
+  url "https://github.com/pereljon/claude-mux/archive/refs/tags/v2.4.5.tar.gz"
+  sha256 "3b7d8a8e4bf74cc6acba1f62a4c214d6f4fd8dcf910594e3e1791f300632cf15"
   license "MIT"
   head "https://github.com/pereljon/claude-mux.git", branch: "main"
 
